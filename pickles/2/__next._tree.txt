@@ -1,0 +1,8 @@
+:HL["/stories-of-kadai-preview/_next/static/chunks/2do7h-a9_-68j.css","style"]
+:HL["/stories-of-kadai-preview/_next/static/chunks/1f_6zkdn46ujz.css","style"]
+:HL["https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..900,0..100,0..1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap","style"]
+:HL["/stories-of-kadai-preview/images/cutouts/gongura-chicken-pickle.webp","image"]
+:HL["/stories-of-kadai-preview/images/cutouts/karam-podi.webp","image"]
+:HL["/stories-of-kadai-preview/images/cutouts/prawn-pickle.webp","image"]
+:HL["/stories-of-kadai-preview/images/cutouts/chicken-pickle.webp","image"]
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"pickles","param":null,"prefetchHints":4192,"slots":{"children":{"name":"v","param":{"type":"d","key":"2","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"y943GbVJDGUcT3uuPZhtu"}
