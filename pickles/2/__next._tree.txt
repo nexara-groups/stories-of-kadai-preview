@@ -5,4 +5,4 @@
 :HL["/stories-of-kadai-preview/images/cutouts/karam-podi.webp","image"]
 :HL["/stories-of-kadai-preview/images/cutouts/prawn-pickle.webp","image"]
 :HL["/stories-of-kadai-preview/images/cutouts/chicken-pickle.webp","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"pickles","param":null,"prefetchHints":4192,"slots":{"children":{"name":"v","param":{"type":"d","key":"2","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"y943GbVJDGUcT3uuPZhtu"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"pickles","param":null,"prefetchHints":4192,"slots":{"children":{"name":"v","param":{"type":"d","key":"2","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"37kjmK7WfBa4vD9Oag5FR"}

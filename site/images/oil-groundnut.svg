@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-label="Groundnut Oil bottle">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="72%">
+      <stop offset="0%" stop-color="#2A1206"/><stop offset="100%" stop-color="#0E0705"/>
+    </radialGradient>
+    <linearGradient id="oil" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6B640"/><stop offset="55%" stop-color="#C9760B"/><stop offset="100%" stop-color="#8A4B10"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity=".34"/>
+      <stop offset="22%" stop-color="#ffffff" stop-opacity=".04"/>
+      <stop offset="78%" stop-color="#ffffff" stop-opacity=".02"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity=".18"/>
+    </linearGradient>
+    <linearGradient id="cap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3A2A20"/><stop offset="100%" stop-color="#15100C"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F6B640" stop-opacity=".55"/><stop offset="100%" stop-color="#F6B640" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <ellipse cx="400" cy="520" rx="300" ry="330" fill="url(#glow)"/>
+  <ellipse cx="400" cy="905" rx="230" ry="34" fill="#000" opacity=".55" filter="url(#soft)"/>
+
+  <!-- bottle -->
+  <g>
+    <path d="M330 205 h140 v72 c0 26 12 40 30 58 34 34 52 74 52 126 v336 c0 46-34 78-82 78 H290 c-48 0-82-32-82-78 V461 c0-52 18-92 52-126 18-18 30-32 30-58 z" fill="#0B0705" opacity=".55"/>
+    <path d="M330 205 h140 v72 c0 26 12 40 30 58 34 34 52 74 52 126 v336 c0 46-34 78-82 78 H290 c-48 0-82-32-82-78 V461 c0-52 18-92 52-126 18-18 30-32 30-58 z" fill="url(#oil)" opacity=".92"/>
+    <path d="M330 205 h140 v72 c0 26 12 40 30 58 34 34 52 74 52 126 v336 c0 46-34 78-82 78 H290 c-48 0-82-32-82-78 V461 c0-52 18-92 52-126 18-18 30-32 30-58 z" fill="url(#glass)"/>
+    <path d="M262 470 q22-46 60-70 v470 q-40-16-60-56 z" fill="#fff" opacity=".14"/>
+    <rect x="322" y="150" width="156" height="62" rx="14" fill="url(#cap)"/>
+    <rect x="322" y="150" width="156" height="62" rx="14" fill="none" stroke="#000" stroke-opacity=".5"/>
+    <g opacity=".35" fill="#000">
+      <rect x="336" y="158" width="6" height="46" rx="3"/><rect x="356" y="158" width="6" height="46" rx="3"/>
+      <rect x="376" y="158" width="6" height="46" rx="3"/><rect x="396" y="158" width="6" height="46" rx="3"/>
+      <rect x="416" y="158" width="6" height="46" rx="3"/><rect x="436" y="158" width="6" height="46" rx="3"/>
+      <rect x="456" y="158" width="6" height="46" rx="3"/>
+    </g>
+    <!-- label -->
+    <rect x="232" y="576" width="336" height="186" rx="18" fill="#FFF7EC" opacity=".96"/>
+    <rect x="248" y="592" width="304" height="154" rx="10" fill="none" stroke="#8A4B10" stroke-opacity=".55" stroke-width="2"/>
+    <text x="400" y="634" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="18" letter-spacing="6" fill="#8A4B10">COLD-PRESSED</text>
+    <line x1="300" y1="650" x2="500" y2="650" stroke="#8A4B10" stroke-opacity=".45" stroke-width="2"/>
+    <text x="400" y="696" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="bold" fill="#20130A">Groundnut Oil</text>
+    <text x="400" y="730" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="18" letter-spacing="1.5" fill="#6A4A2A">Wood-pressed · Kadiri</text>
+  </g>
+
+  <!-- drops -->
+  <g fill="#F6B640" opacity=".85">
+    <circle cx="140" cy="300" r="9"/><circle cx="668" cy="360" r="12"/><circle cx="622" cy="248" r="7"/>
+    <circle cx="176" cy="700" r="7"/><circle cx="664" cy="740" r="10"/>
+  </g>
+</svg>

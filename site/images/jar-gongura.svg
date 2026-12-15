@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-label="Gongura Pachadi pack">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="36%" r="74%">
+      <stop offset="0%" stop-color="#2A1A10"/><stop offset="100%" stop-color="#0B0605"/>
+    </radialGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8E1C2C"/><stop offset="100%" stop-color="#4A0A16"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fff" stop-opacity=".26"/>
+      <stop offset="28%" stop-color="#fff" stop-opacity=".03"/>
+      <stop offset="76%" stop-color="#fff" stop-opacity=".02"/>
+      <stop offset="100%" stop-color="#fff" stop-opacity=".16"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFB4A1" stop-opacity=".38"/><stop offset="100%" stop-color="#FFB4A1" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="16"/></filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <ellipse cx="400" cy="500" rx="300" ry="320" fill="url(#glow)"/>
+  <ellipse cx="400" cy="898" rx="220" ry="30" fill="#000" opacity=".55" filter="url(#soft)"/>
+  <g>
+    <rect x="208" y="286" width="384" height="512" rx="46" fill="url(#body)"/>
+    <rect x="208" y="286" width="384" height="512" rx="46" fill="url(#sheen)"/>
+    <rect x="232" y="228" width="336" height="70" rx="18" fill="#1F150E"/>
+    <rect x="232" y="228" width="336" height="70" rx="18" fill="none" stroke="#000" stroke-opacity=".45"/>
+    <g opacity=".38" fill="#000"><rect x="246" y="236" width="8" height="54" rx="4"/><rect x="269" y="236" width="8" height="54" rx="4"/><rect x="292" y="236" width="8" height="54" rx="4"/><rect x="315" y="236" width="8" height="54" rx="4"/><rect x="338" y="236" width="8" height="54" rx="4"/><rect x="361" y="236" width="8" height="54" rx="4"/><rect x="384" y="236" width="8" height="54" rx="4"/><rect x="407" y="236" width="8" height="54" rx="4"/><rect x="430" y="236" width="8" height="54" rx="4"/><rect x="453" y="236" width="8" height="54" rx="4"/><rect x="476" y="236" width="8" height="54" rx="4"/><rect x="499" y="236" width="8" height="54" rx="4"/><rect x="522" y="236" width="8" height="54" rx="4"/><rect x="545" y="236" width="8" height="54" rx="4"/></g>
+    <rect x="236" y="446" width="328" height="264" rx="16" fill="#120A06" fill-opacity=".42" stroke="#FFB4A1" stroke-opacity=".35"/>
+    
+    <text x="400" y="500" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="17" letter-spacing="5" fill="#FFB4A1">STORIES OF KADAI</text>
+    <line x1="300" y1="516" x2="500" y2="516" stroke="#FFB4A1" stroke-opacity=".55" stroke-width="2"/>
+    <text x="400" y="566" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-weight="bold" fill="#FFF7EC">Gongura Pachadi</text>
+    <text x="400" y="600" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#FFF7EC" fill-opacity=".78">Sorrel leaf · Red chilli</text>
+    <rect x="332" y="622" width="136" height="38" rx="19" fill="#FFF7EC" fill-opacity=".14" stroke="#FFB4A1" stroke-opacity=".5"/>
+    <text x="400" y="648" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="19" letter-spacing="2" fill="#FFF7EC">NET 400 g</text>
+    <path d="M252 350 q148 40 296 0" stroke="#FFB4A1" stroke-opacity=".3" stroke-width="2" fill="none"/>
+  </g>
+</svg>
