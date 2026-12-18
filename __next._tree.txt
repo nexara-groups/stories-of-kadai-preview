@@ -1,4 +1,4 @@
-:HL["/stories-of-kadai-preview/_next/static/chunks/2do7h-a9_-68j.css","style"]
-:HL["/stories-of-kadai-preview/_next/static/chunks/1f_6zkdn46ujz.css","style"]
+:HL["/stories-of-kadai-preview/_next/static/chunks/2czw_awrp1abv.css","style"]
+:HL["/stories-of-kadai-preview/_next/static/chunks/2y1mskb6ena5p.css","style"]
 :HL["https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..900,0..100,0..1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"37kjmK7WfBa4vD9Oag5FR"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"EphwW4c1w6CJjtMSKput6"}
